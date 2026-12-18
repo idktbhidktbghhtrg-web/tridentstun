@@ -1,0 +1,6 @@
+# How long the shield is disabled, in ticks (20 ticks = 1 second). Axes use 100.
+stun-ticks: 100
+# Also stun when hitting with a trident in melee (not just thrown)
+melee: true
+# Also stun when the trident is thrown
+thrown: true

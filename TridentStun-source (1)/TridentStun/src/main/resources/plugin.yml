@@ -1,0 +1,5 @@
+name: TridentStun
+version: 1.0.0
+main: com.example.tridentstun.TridentStun
+api-version: "1.21"
+description: Tridents disable (stun) shields on hit, like axes.
